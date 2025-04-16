@@ -1,6 +1,6 @@
 # Table of Contents
 1. [My Topic Title](#Heading-1)
-2. [My topic subtitle](#my-topic-subtitle)
+2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
 
 
 
@@ -14,11 +14,21 @@ Here is my text
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![Aditya Boston](https://github.com/user-attachments/assets/feea3111-3b2b-4fdc-a643-adfd2cda59ef)
+![bot 4](https://github.com/user-attachments/assets/ff400533-2639-46c6-bf3d-91f2b3a25c46)
+
+
+
 
 
 ## Heading 2
-### Heading 3
+### This is a long title for a place to link to!
 Welcome to the Mayuri-Tagare wiki!
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=Ls8XNIS8tCM"> 
+		<img src="https://img.youtube.com/vi/Ls8XNIS8tCM/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
