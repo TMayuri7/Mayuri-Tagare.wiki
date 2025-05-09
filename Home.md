@@ -27,8 +27,8 @@ Welcome to the Mayuri-Tagare wiki!
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
 <div align="left"> 
-	<a href="https://www.youtube.com/watch?v=Ls8XNIS8tCM"> 
-		<img src="https://img.youtube.com/vi/Ls8XNIS8tCM/0.jpg" style="width:100%;"> 
+	<a href="https://www.youtube.com/watch?v=Oaj3RBIoGFc"> 
+		<img src="https://img.youtube.com/v=Oaj3RBIoGFc" style="width:100%;"> 
 	</a> 
 </div>
 
