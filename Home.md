@@ -28,7 +28,7 @@ Welcome to the Mayuri-Tagare wiki!
 
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=Oaj3RBIoGFc"> 
-		<img src="https://img.youtube.com/v=Oaj3RBIoGFc" style="width:100%;"> 
+		<img src="https://www.youtube.com/watch?v=Oaj3RBIoGFc" style="width:100%;"> 
 	</a> 
 </div>
 
